@@ -2,6 +2,8 @@
 
 **Mood-Based Playlist Application**
 
+\<p align="center">   \<a href="[https://kirmoodiee-j2mkaudwjhxhyssjw3elyr.streamlit.app/](https://kirmoodiee-j2mkaudwjhxhyssjw3elyr.streamlit.app/)">     \<strong>▶ Try Kirmoodie Live\</strong>   \</a> \</p>
+
 ## About
 
 Kirmoodie is a web application developed using Python and Streamlit. It provides Spotify playlist recommendations based on the user's current mood.
@@ -17,12 +19,13 @@ Kirmoodie is a web application developed using Python and Streamlit. It provides
 
 - Python
 - Streamlit
-- Spotify
+- Spotify Playlist Links
 
 ## How to Run
 
 1. Clone this repository.
-2. Install the dependencies:
+
+2. Install dependencies:
 
    ```bash
    pip install -r requirements.txt
