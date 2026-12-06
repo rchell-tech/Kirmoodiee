@@ -88,4 +88,5 @@ if st.session_state.get("show_playlist"):
         )
 
 st.space("medium")
-st.caption("Made for better listening moments.streamlit run ")
+st.caption("Made for better listening moments.")
+st.caption("Created by [R] © 2026")
